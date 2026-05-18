@@ -85,10 +85,11 @@ function render(data) {
   //   //날씨설명
   // console.log(data.weather[0].description);
 
-  place.textContent = data.city.name;
+  let cn = data.city.name;
+  place.textContent = `여기는 ${cn} (이)다.`;
 
   let des = data.list[0].weather[0].description;
-  h3.textContent = `${des}!`;
+  h3.textContent = `오늘의 날씨는 ${des}!`;
 
   //차트만들기
   let temps = []; //온도

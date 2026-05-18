@@ -1,6 +1,8 @@
 * {
   margin: 0px;
   padding: 0px;
+  box-sizing: border-box;
+  font-family: "Jua", sans-serif;
 }
 ul {
   list-style: none;
@@ -21,6 +23,9 @@ body {
   background-repeat: no-repeat;
   background-size: contain;
 }
+.rainbow {
+  width: 150px;
+}
 ul {
   width: 100%;
   display: flex;
@@ -38,7 +43,25 @@ li:hover {
   transform: scale(1.1);
   transition: 0.2s;
 }
+.first {
+  display: flex;
+  justify-content: left;
+  align-items: center;
+}
 
+@keyframes side {
+  0% {
+    transform: rotate(-3deg);
+  }
+
+  50% {
+    transform: rotate(3deg);
+  }
+
+  100% {
+    transform: rotate(-3deg);
+  }
+}
 canvas#weatherChart {
   width: 100% !important;
   background-color: #eee;
@@ -54,12 +77,19 @@ canvas#weatherChart {
 }
 
 @media (min-width: 701px) {
+  .rainbow {
+    width: 170px;
+    object-fit: contain;
+    animation: side 2s ease-in-out infinite;
+    margin-top: 80px;
+    margin-right: 100px;
+  }
   .search {
     width: 100%;
     max-width: 300px;
     display: flex;
     gap: 10px;
-    margin: 120px auto 50px;
+    margin: 120px 0px 50px;
   }
   .chart-box {
     width: 500px;
@@ -71,18 +101,24 @@ canvas#weatherChart {
   }
   .wrap h3 {
     margin-top: 42px;
-    margin-left: 250px;
     font-size: 2rem;
   }
 }
-@media (max-width: 700px) and (min-width: 500px) {
+@media (max-width: 700px) and (min-width: 550px) {
+  .rainbow {
+    width: 120px;
+    object-fit: contain;
+    animation: side 2s ease-in-out infinite;
+    margin-top: 120px;
+    margin-right: 80px;
+  }
   .search {
     width: 100%;
     max-width: 300px;
     display: flex;
     gap: 10px;
     margin-top: clamp(120px, 17vh, 150px);
-    margin-bottom: clamp(30px, 5vh, 70px);
+    margin-bottom: clamp(20px, 3vh, 50px);
   }
   .chart-box {
     min-width: 300px;
@@ -96,11 +132,17 @@ canvas#weatherChart {
   }
   .wrap h3 {
     margin-top: clamp(30px, 3vh, 70px);
-    margin-left: 250px;
     font-size: 1.5rem;
   }
 }
-@media (max-width: 501px) and (min-width: 300px) {
+@media (max-width: 551px) and (min-width: 300px) {
+  .rainbow {
+    width: 100px;
+    object-fit: contain;
+    animation: side 2s ease-in-out infinite;
+    margin-top: 200px;
+    margin-right: 60px;
+  }
   .search {
     width: 100%;
     max-width: 200px;
@@ -124,7 +166,7 @@ canvas#weatherChart {
   }
   .wrap h3 {
     margin-top: clamp(20px, 1.5vh, 40px);
-    margin-left: 250px;
     font-size: 1.2rem;
+    padding-bottom: 30vh;
   }
 }
