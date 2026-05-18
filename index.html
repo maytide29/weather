@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="search">
+        <input type="text" class="form-control" placeholder="도시 이름 입력" />
+        <button type="button" class="btn btn-success" id="searchBtn">
+          검색
+        </button>
+      </div>
+      <ul>
+        <li>
+          <img />
+          <p></p>
+          <div class="temp"></div>
+        </li>
+        <li>
+          <img />
+          <p></p>
+          <div class="temp"></div>
+        </li>
+        <li>
+          <img />
+          <p></p>
+          <div class="temp"></div>
+        </li>
+        <li>
+          <img />
+          <p></p>
+          <div class="temp"></div>
+        </li>
+        <li>
+          <img />
+          <p></p>
+          <div class="temp"></div>
+        </li>
+        <li>
+          <img />
+          <p></p>
+          <div class="temp"></div>
+        </li>
+      </ul>
+      <div class="chart-box">
+        <canvas id="weatherChart"></canvas>
+      </div>
+      <p id="location"></p>
+      <h3></h3>
+    </div>
+    <script src="weather.js"></script>
+  </body>
+</html>
