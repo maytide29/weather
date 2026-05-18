@@ -10,6 +10,10 @@ ul {
 
 body {
   text-align: center;
+  background-image: url(img/bg.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
 }
 .wrap {
   display: flex;
