@@ -100,11 +100,13 @@ canvas#weatherChart {
     margin: 0px auto;
   }
   #location {
-    margin: 75px auto 0px;
+    /* margin: 75px auto 0px; */
+    margin: 20px auto 0px;
     font-size: 2rem;
   }
   .wrap h3 {
-    margin-top: 42px;
+    /* margin-top: 42px; */
+    margin-top: 18px;
     font-size: 2rem;
   }
 }
